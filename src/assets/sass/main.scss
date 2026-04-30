@@ -1,0 +1,59 @@
+@use './common/fonts.scss';
+@use './common/common.scss';
+
+:root {
+    --bg: #F3EDF7;
+    --shadow: 0px 4px 4px 0px #00000040;
+    --title: #1C1B1F;
+    --text: #49454F;
+    --date: #CAC4D0;
+    --purple: #6750A4;
+    --red: #CF1B1B;
+    --delBg: #FFE1E1;
+    --editBg: #E6DDFF;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg);
+    box-shadow: var(--shadow);
+    padding: 15px 20px;
+
+    &_lang {
+        position: relative;
+        width: 55px;
+        height: 25px;
+        overflow: hidden;
+
+        &_btn {
+            font-size: 20px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            transition: 0.3s;
+            position: absolute;
+            transform: translateY(-100%);
+
+            &.active{
+             transform: translateY(0);
+            }
+
+            img {
+                width: 25px;
+            }
+        }
+    }
+
+    &_title {
+        font-weight: 500;
+        font-size: 22px;
+        line-height: 28px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: var(--title);
+
+    }
+}
